@@ -1,0 +1,2 @@
+If ''k'' is the number of hash functions and each has no significant correlation between each other, then the probability that the bit is not set to 1 by any of the hash functions is
+:<math>\left(1-\frac{1}{m}\right)^k.</math>
