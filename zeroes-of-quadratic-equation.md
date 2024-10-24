@@ -16,7 +16,7 @@
 * c. $\sqrt5-3$
 * d. $3-\sqrt5$
 
-4. If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)=a{x}^2-bx-c$ then value of ${\beta-\alpha}^2$ is
+4. If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)=a{x}^2-bx-c$ then value of ${(\beta-\alpha)}^2$ is
 * a. ${b}^3+4ac/{a}^2c$
 * b. ${b}^2-4ac/{a}^2c$
 * c. ${b}^2-4ac/{a}2$
