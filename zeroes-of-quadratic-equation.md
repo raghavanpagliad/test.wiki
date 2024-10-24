@@ -10,4 +10,4 @@
 * c. 16/5
 * d. 5/16
 
-3.  If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= {x}^2 - (sqrt(5)-1)x$
+3.  If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= {x}^2 - (\sqrt(5)-1)x$
