@@ -21,3 +21,5 @@
 * b. $({b}^2-4ac)/{a}^2c$
 * c. $({b}^2-4ac)/{a}2$
 * d. ($3ac-{b}^2)/2ac$
+
+5.  If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)={x}^2-2x-12$ then the value of ${\alpha}^2/{\beta}^2+{\beta}^2/{\alpha}^2$ is
