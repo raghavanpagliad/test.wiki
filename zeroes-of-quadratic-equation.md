@@ -4,4 +4,4 @@
 * c. -24
 * d. -25
 
-2. If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= 4{x}^2 -8x+6$ then the value of $1\div\alpha+1\div\beta$ is
+2. If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= 4{x}^2 -8x+6$ then the value of $1/\alpha+1/\beta$ is
