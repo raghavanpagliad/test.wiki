@@ -6,6 +6,8 @@
 
 2. If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= 4{x}^2 -8x+6$ then the value of $1/\alpha + 1/\beta$ is
 * a. 3/4
-* b. 25
-* c. -24
-* d. -25
+* b. 4/3
+* c. 16/5
+* d. 5/16
+
+3.  If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= {x}^2 - (sqrt(5)-1)x$
