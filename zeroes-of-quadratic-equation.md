@@ -11,3 +11,7 @@
 * d. 5/16
 
 3.  If $\alpha$ and $\beta$ are the zeros of polynomial $f(x)= {x}^2 - (\sqrt5-1)x-(\sqrt5+1)$ then the value of $1/\alpha^2 + 1/\beta^2$ is
+* a. $3+\sqrt5$
+* b. $-3-\sqrt5$
+* c. $\sqrt5-3$
+* d. $3-\sqrt5$
